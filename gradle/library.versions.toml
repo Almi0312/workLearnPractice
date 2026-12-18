@@ -5,12 +5,14 @@ aspectJVersion = "1.9.21.1"
 reflectionVersion = "0.10.2"
 testngVersion = "7.12.0"
 selenideVersion = "7.16.2"
+password4jVersion="1.8.4"
 
 [libraries]
 jUnit-bom = { module = "org.junit:junit-bom", version.ref = "jUnitVersion" }
 jUnit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "jUnitVersion" }
 junit5-launcher = { module = "org.junit.platform:junit-platform-launcher",  version.ref = "jUnitVersion"}
 testng = {module = "org.testng:testng", version.ref = "testngVersion" }
+password4j = {module = "com.password4j:password4j", version.ref = "password4jVersion" }
 #stat analyze
 spotbug = { module = "com.github.spotbugs:spotbugs-annotations", version.ref = "spotBugVersion" }
 aspectJ = { module = "org.aspectj:aspectjrt", version.ref = "aspectJVersion" }

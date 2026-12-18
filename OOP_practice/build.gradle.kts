@@ -14,6 +14,7 @@ dependencies {
     implementation(libs.bundles.jUnit)
     implementation(libs.selenide)
     implementation(libs.spotbug)
+    implementation(libs.password4j)
 }
 
 tasks.test {
