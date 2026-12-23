@@ -9,3 +9,5 @@
 8. [OrderProcessor — побочные эффекты и идемпотентность](./order_processor/OrderProcessor_refactoring_kata.md)
 9. [ProductCatalog — кэширование и дублирование состояния](./product_catalog/ProductCatalog_refactoring_kata.md)
 10. [PriceCalculator — правила цены в одном месте](./price_calculator/PriceCalculator_ref_kata.md)
+11. [ReportGenerator — форматы отчёта в одном методе](./report_generator/ReportGenerator_ref_kata.md)
+12. 
