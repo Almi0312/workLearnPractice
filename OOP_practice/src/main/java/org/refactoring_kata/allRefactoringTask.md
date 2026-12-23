@@ -8,3 +8,4 @@
 7. [NotificationService — связность и расширяемость](./notification_service/NotificationService_refactoring_kata.md)
 8. [OrderProcessor — побочные эффекты и идемпотентность](./order_processor/OrderProcessor_refactoring_kata.md)
 9. [ProductCatalog — кэширование и дублирование состояния](./product_catalog/ProductCatalog_refactoring_kata.md)
+10. [PriceCalculator — правила цены в одном месте](./price_calculator/PriceCalculator_ref_kata.md)
