@@ -12,3 +12,6 @@
 10. [PriceCalculator — правила цены в одном месте](./price_calculator/PriceCalculator_ref_kata.md)
 11. [ReportGenerator — форматы отчёта в одном методе](./report_generator/ReportGenerator_ref_kata.md)
 12. [OrderWorkflow — конечный автомат в if/else](./order_workflow/OrderWorkflow_ref_kata.md)
+13. [OrderService — события вместо прямых вызовов](./order_service/OrderService_ref_kata.md)
+14. [PricingEngine — правила как коллаборация объектов](./pricing_engine/PricingEngine_ref_kata.md)
+15. [PluginHost — расширяемость без перекомпиляции](./plugin_host/PluginHost_ref_kata.md)
